@@ -1,0 +1,37 @@
+﻿"Question","Route","Status","Generator","Latency_ms","Passed","Answer"
+"What is the refund policy?","knowledge","completed","gemini_unverified","7372","True","Customers may request a refund within 14 calendar days of purchase by providing an order ID and proof of payment. Approved refunds are processed within 5 business days. Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt]."
+"Can I get my money back?","knowledge","completed","gemini_unverified","9118","True","Yes, you can request a refund within 14 calendar days of purchase, provided you supply an order ID and proof of payment [refunds.txt]. Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt]. Approved refunds are processed within 5 business days [refunds.txt]."
+"How do I protect my account?","knowledge","completed","gemini_unverified","7276","True","To protect your account, you must enable multi-factor authentication (MFA) and never share your passwords in support tickets [security.txt]."
+"How do I report a security incident?","knowledge","completed","gemini_unverified","6641","True","Suspected security incidents should be reported to the internal security desk immediately [security.txt]."
+"What is the expense reimbursement policy?","knowledge","completed","gemini_unverified","9853","True","Based on the provided evidence, the expense reimbursement policy is as follows:
+
+* Expense claims must be submitted within 30 days of purchase [expenses.txt].
+* Itemized receipts must be attached [expenses.txt].
+* Expenses above INR 5000 require manager approval [expenses.txt].
+* Reimbursements are issued in the next monthly payment cycle [expenses.txt]."
+"Show total sales by region","analytics","completed","sql_template","2395","True","Sample sales grouped by region. Total revenue: INR 780,000."
+"Show monthly revenue","analytics","completed","sql_template","2389","True","Sample sales grouped by month. Total revenue: INR 780,000."
+"Draft an email explaining the refund policy","draft","awaiting_approval","gemini_unverified","8336","True","Subject: Follow-up on your request
+
+Hello,
+
+Subject: Refund Policy Information
+
+Dear Customer,
+
+Here are the details of our refund policy:
+* Customers may request a refund within 14 calendar days of purchase [refunds.txt].
+* Refunds require an order ID and proof of payment [refunds.txt].
+* Approved refunds are processed within 5 business days [refunds.txt].
+* Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt].
+
+Please let us know if you need any further assistance.
+
+Best regards,
+AgentWork AI
+
+Regards,
+Support team"
+"What is the capital of France?","knowledge","completed","abstained","5958","True","I could not find supporting evidence in the knowledge base."
+"quasar zephyr xenolith","knowledge","completed","abstained","5503","True","I could not find supporting evidence in the knowledge base."
+"How do I cook pasta?","knowledge","completed","abstained","5711","True","I could not find supporting evidence in the knowledge base."

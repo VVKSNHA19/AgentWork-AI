@@ -1,0 +1,101 @@
+[
+    {
+        "Question":  "What is the refund policy?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  7372,
+        "Passed":  true,
+        "Answer":  "Customers may request a refund within 14 calendar days of purchase by providing an order ID and proof of payment. Approved refunds are processed within 5 business days. Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt]."
+    },
+    {
+        "Question":  "Can I get my money back?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  9118,
+        "Passed":  true,
+        "Answer":  "Yes, you can request a refund within 14 calendar days of purchase, provided you supply an order ID and proof of payment [refunds.txt]. Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt]. Approved refunds are processed within 5 business days [refunds.txt]."
+    },
+    {
+        "Question":  "How do I protect my account?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  7276,
+        "Passed":  true,
+        "Answer":  "To protect your account, you must enable multi-factor authentication (MFA) and never share your passwords in support tickets [security.txt]."
+    },
+    {
+        "Question":  "How do I report a security incident?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  6641,
+        "Passed":  true,
+        "Answer":  "Suspected security incidents should be reported to the internal security desk immediately [security.txt]."
+    },
+    {
+        "Question":  "What is the expense reimbursement policy?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  9853,
+        "Passed":  true,
+        "Answer":  "Based on the provided evidence, the expense reimbursement policy is as follows:\n\n* Expense claims must be submitted within 30 days of purchase [expenses.txt].\n* Itemized receipts must be attached [expenses.txt].\n* Expenses above INR 5000 require manager approval [expenses.txt].\n* Reimbursements are issued in the next monthly payment cycle [expenses.txt]."
+    },
+    {
+        "Question":  "Show total sales by region",
+        "Route":  "analytics",
+        "Status":  "completed",
+        "Generator":  "sql_template",
+        "Latency_ms":  2395,
+        "Passed":  true,
+        "Answer":  "Sample sales grouped by region. Total revenue: INR 780,000."
+    },
+    {
+        "Question":  "Show monthly revenue",
+        "Route":  "analytics",
+        "Status":  "completed",
+        "Generator":  "sql_template",
+        "Latency_ms":  2389,
+        "Passed":  true,
+        "Answer":  "Sample sales grouped by month. Total revenue: INR 780,000."
+    },
+    {
+        "Question":  "Draft an email explaining the refund policy",
+        "Route":  "draft",
+        "Status":  "awaiting_approval",
+        "Generator":  "gemini_unverified",
+        "Latency_ms":  8336,
+        "Passed":  true,
+        "Answer":  "Subject: Follow-up on your request\n\nHello,\n\nSubject: Refund Policy Information\n\nDear Customer,\n\nHere are the details of our refund policy:\n* Customers may request a refund within 14 calendar days of purchase [refunds.txt].\n* Refunds require an order ID and proof of payment [refunds.txt].\n* Approved refunds are processed within 5 business days [refunds.txt].\n* Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt].\n\nPlease let us know if you need any further assistance.\n\nBest regards,\nAgentWork AI\n\nRegards,\nSupport team"
+    },
+    {
+        "Question":  "What is the capital of France?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "abstained",
+        "Latency_ms":  5958,
+        "Passed":  true,
+        "Answer":  "I could not find supporting evidence in the knowledge base."
+    },
+    {
+        "Question":  "quasar zephyr xenolith",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "abstained",
+        "Latency_ms":  5503,
+        "Passed":  true,
+        "Answer":  "I could not find supporting evidence in the knowledge base."
+    },
+    {
+        "Question":  "How do I cook pasta?",
+        "Route":  "knowledge",
+        "Status":  "completed",
+        "Generator":  "abstained",
+        "Latency_ms":  5711,
+        "Passed":  true,
+        "Answer":  "I could not find supporting evidence in the knowledge base."
+    }
+]

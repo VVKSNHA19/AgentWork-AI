@@ -1,0 +1,66 @@
+﻿{
+    "approved_run":  {
+                         "id":  "d7cf1e35-997e-4fb7-8428-e1b42a1ddf25",
+                         "created_at":  "2026-12-25T16:44:44.825976+00:00",
+                         "latency_ms":  10553,
+                         "evidence":  [
+                                          {
+                                              "source":  "refunds.txt",
+                                              "passage":  "Refund policy\nCustomers may request a refund within 14 calendar days of purchase. Refunds require an order ID and proof of payment. Approved refunds are processed within 5 business days. Subscription renewals are eligible only if requested within 48 hours of renewal.",
+                                              "score":  0.032787
+                                          }
+                                      ],
+                         "rows":  [
+
+                                  ],
+                         "warnings":  [
+                                          "LLM-generated response. Factual claims and citations require independent verification."
+                                      ],
+                         "question":  "Draft an email explaining the refund policy",
+                         "requested_route":  "draft",
+                         "route":  "draft",
+                         "group":  "region",
+                         "answer":  "Subject: Follow-up on your request\n\nHello,\n\nDear Customer,\n\nHere is our refund policy:\n- Refund requests must be made within 14 calendar days of purchase [refunds.txt].\n- Requests require an order ID and proof of payment [refunds.txt].\n- Approved refunds are processed within 5 business days [refunds.txt].\n- Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt].\n\nBest regards,\nAgentWork AI\n\nRegards,\nSupport team",
+                         "status":  "approved",
+                         "generator":  "gemini_unverified",
+                         "trace":  [
+                                       "supervisor â draft",
+                                       "document retrieval",
+                                       "draft creation",
+                                       "review required",
+                                       "response validation"
+                                   ]
+                     },
+    "rejected_run":  {
+                         "id":  "9a9dfdf4-f6c4-462e-9b40-1c185836abbd",
+                         "created_at":  "2026-12-25T16:44:54.112402+00:00",
+                         "latency_ms":  9241,
+                         "evidence":  [
+                                          {
+                                              "source":  "refunds.txt",
+                                              "passage":  "Refund policy\nCustomers may request a refund within 14 calendar days of purchase. Refunds require an order ID and proof of payment. Approved refunds are processed within 5 business days. Subscription renewals are eligible only if requested within 48 hours of renewal.",
+                                              "score":  0.032787
+                                          }
+                                      ],
+                         "rows":  [
+
+                                  ],
+                         "warnings":  [
+                                          "LLM-generated response. Factual claims and citations require independent verification."
+                                      ],
+                         "question":  "Draft an email explaining the refund policy",
+                         "requested_route":  "draft",
+                         "route":  "draft",
+                         "group":  "region",
+                         "answer":  "Subject: Follow-up on your request\n\nHello,\n\nDear Customer,\n\nHere are the details of our refund policy:\n* Customers may request a refund within 14 calendar days of purchase [refunds.txt].\n* Requests require an order ID and proof of payment [refunds.txt].\n* Approved refunds are processed within 5 business days [refunds.txt].\n* Subscription renewals are eligible only if requested within 48 hours of renewal [refunds.txt].\n\nPlease let us know if you need any further assistance.\n\nRegards,\nSupport team",
+                         "status":  "rejected",
+                         "generator":  "gemini_unverified",
+                         "trace":  [
+                                       "supervisor â draft",
+                                       "document retrieval",
+                                       "draft creation",
+                                       "review required",
+                                       "response validation"
+                                   ]
+                     }
+}
