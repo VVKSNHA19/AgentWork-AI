@@ -66,3 +66,8 @@ similarity_results.txt
 Thumbs.db
 
 diagnostic_code.txt
+
+# Local development files
+.agents/
+.claude/
+agentwork-ai.txt

@@ -6,7 +6,7 @@
     "retrieval_cases": 7,
     "hit_at_3": 1.0,
     "hit_at_1": 1.0,
-    "median_latency_ms": 1086.0,
+    "median_latency_ms": 980.0,
     "mode": "extractive, direct tools, SQLite; synthetic hand-written cases"
   },
   "results": [
@@ -20,7 +20,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 2349
+      "latency_ms": 2568
     },
     {
       "question": "How many days to submit expense claims?",
@@ -32,7 +32,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 966
+      "latency_ms": 997
     },
     {
       "question": "What is the MFA access security rule?",
@@ -44,7 +44,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 990
+      "latency_ms": 1035
     },
     {
       "question": "What is the Priority 1 incident response target?",
@@ -56,7 +56,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 1121
+      "latency_ms": 968
     },
     {
       "question": "When does the manager assign a mentor?",
@@ -68,7 +68,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 1247
+      "latency_ms": 940
     },
     {
       "question": "quasar zephyr xenolith",
@@ -79,7 +79,7 @@
       "hit_at_3": null,
       "hit_at_1": null,
       "passed": true,
-      "latency_ms": 1051
+      "latency_ms": 992
     },
     {
       "question": "Show sales revenue by region",
@@ -90,7 +90,7 @@
       "hit_at_3": null,
       "hit_at_1": null,
       "passed": true,
-      "latency_ms": 12
+      "latency_ms": 9
     },
     {
       "question": "Show sales revenue by month",
@@ -101,7 +101,7 @@
       "hit_at_3": null,
       "hit_at_1": null,
       "passed": true,
-      "latency_ms": 11
+      "latency_ms": 7
     },
     {
       "question": "Draft an email explaining refund policy",
@@ -113,7 +113,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 1427
+      "latency_ms": 911
     },
     {
       "question": "Draft an email about expense reimbursement",
@@ -125,7 +125,7 @@
       "hit_at_3": true,
       "hit_at_1": true,
       "passed": true,
-      "latency_ms": 1344
+      "latency_ms": 1026
     }
   ]
 }
