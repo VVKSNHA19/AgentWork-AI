@@ -1,0 +1,2 @@
+Support service levels
+Priority 1 incidents have a 2-hour initial response target. Priority 2 incidents have a 8-business-hour response target. Priority 3 requests receive a response within 2 business days. Support operates Monday through Friday.

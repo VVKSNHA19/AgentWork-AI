@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentWork AI — Workspace</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand"><span class="logo">A</span><div>AgentWork<span class="green"> AI</span><small>Automation workspace</small></div></div>
+  <div class="navlabel">WORKSPACE</div>
+  <button class="nav active" id="newTask">✳ &nbsp; New task</button>
+  <button class="nav" id="viewHistory">◷ &nbsp; Run history</button>
+  <a class="nav" href="/docs" target="_blank" rel="noopener">⌘ &nbsp; API reference</a>
+  <div class="navlabel">SYSTEM</div>
+  <div class="status"><span class="dot"></span><span id="health">Connecting…</span></div>
+  <div class="sidebar-foot">Portfolio sandbox<br><small>Synthetic business data only</small></div>
+</aside>
+<main>
+<header><div><div class="eyebrow">WORKFLOW STUDIO</div><h1>What can we work on?</h1><p>Delegate a business task and review the evidence behind the result.</p></div><span class="tag">Local demo</span></header>
+<section class="panel composer" id="composer">
+<label for="question">Describe your task</label>
+<textarea id="question" maxlength="1000" placeholder="Ask about a policy, analyse sales, or draft a response…"></textarea>
+<div class="controls"><select id="route" aria-label="Agent routing"><option value="auto">Auto route</option><option value="knowledge">Document agent</option><option value="analytics">Data agent</option><option value="draft">Draft agent</option></select><button id="submit" class="primary">Run workflow <span>→</span></button></div>
+<div class="examples"><span>Try:</span><button data-q="What is the refund policy?">Refund policy</button><button data-q="Show sales revenue by region">Sales by region</button><button data-q="Draft an email explaining the refund policy">Draft email</button></div>
+<details><summary>API access settings</summary><label for="key">Optional API key</label><input type="password" id="key" placeholder="Only if server requires a key" autocomplete="off"></details>
+</section>
+<div class="section-head"><h2>Latest run</h2><span id="runstatus" class="pill neutral">Ready</span></div>
+<section class="results">
+<article class="panel output"><div class="overline">AGENT OUTPUT</div><div id="answer" class="placeholder">Run a task to see its response, citations and data.</div><div id="warnings"></div><div id="chart"></div><div id="approval"></div></article>
+<article class="panel trace"><div class="overline">EXECUTION TRACE</div><ol id="steps"><li class="muted">Waiting for a task</li></ol><div class="metrics"><div><small>Latency</small><strong id="latency">—</strong></div><div><small>Generator</small><strong id="generator">—</strong></div></div></article>
+</section>
+<section class="panel" id="sourcesPanel"><div class="section-head"><h2>Source evidence</h2><span id="sourceCount" class="muted">0 sources</span></div><div id="sources" class="placeholder">Relevant source passages will appear here.</div></section>
+<section class="panel" id="history"><div class="section-head"><h2>Recent runs</h2><button class="secondary" id="refresh">Refresh</button></div><div id="historyList" class="placeholder">No runs yet.</div></section>
+</main>
+</div>
+<script src="/app.js" defer></script></body></html>

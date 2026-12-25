@@ -1,0 +1,68 @@
+.env
+.env.*
+!.env.example
+.venv/
+.embedding_cache/
+*.bak
+__pycache__/
+.pytest_cache/
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Debug and backup files
+*.bak
+debug_*.py
+debug_results.txt
+similarity_results.txt
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Debug and backup files
+*.bak
+debug_*.py
+debug_results.txt
+similarity_results.txt
+
+# IDE and temporary files
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+diagnostic_code.txt

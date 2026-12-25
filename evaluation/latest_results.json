@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "cases": 10,
+    "passed": 10,
+    "route_accuracy": 1.0,
+    "retrieval_cases": 7,
+    "hit_at_3": 1.0,
+    "hit_at_1": 1.0,
+    "median_latency_ms": 1086.0,
+    "mode": "extractive, direct tools, SQLite; synthetic hand-written cases"
+  },
+  "results": [
+    {
+      "question": "What is the refund policy?",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "answer_contains": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 2349
+    },
+    {
+      "question": "How many days to submit expense claims?",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "answer_contains": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 966
+    },
+    {
+      "question": "What is the MFA access security rule?",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "answer_contains": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 990
+    },
+    {
+      "question": "What is the Priority 1 incident response target?",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "answer_contains": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 1121
+    },
+    {
+      "question": "When does the manager assign a mentor?",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "answer_contains": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 1247
+    },
+    {
+      "question": "quasar zephyr xenolith",
+      "checks": {
+        "route": true,
+        "abstained": true
+      },
+      "hit_at_3": null,
+      "hit_at_1": null,
+      "passed": true,
+      "latency_ms": 1051
+    },
+    {
+      "question": "Show sales revenue by region",
+      "checks": {
+        "route": true,
+        "total": true
+      },
+      "hit_at_3": null,
+      "hit_at_1": null,
+      "passed": true,
+      "latency_ms": 12
+    },
+    {
+      "question": "Show sales revenue by month",
+      "checks": {
+        "route": true,
+        "total": true
+      },
+      "hit_at_3": null,
+      "hit_at_1": null,
+      "passed": true,
+      "latency_ms": 11
+    },
+    {
+      "question": "Draft an email explaining refund policy",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "status": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 1427
+    },
+    {
+      "question": "Draft an email about expense reimbursement",
+      "checks": {
+        "route": true,
+        "retrieval": true,
+        "status": true
+      },
+      "hit_at_3": true,
+      "hit_at_1": true,
+      "passed": true,
+      "latency_ms": 1344
+    }
+  ]
+}

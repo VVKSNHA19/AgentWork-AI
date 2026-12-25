@@ -1,0 +1,2 @@
+Access security policy
+All staff must enable multi-factor authentication (MFA). Access reviews occur every 90 days. Suspected security incidents should be reported to the internal security desk immediately. Never share passwords in support tickets.

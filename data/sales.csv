@@ -1,0 +1,7 @@
+month,region,product,revenue_inr,orders
+2026-09,West,Starter,120000,60
+2026-09,East,Pro,90000,30
+2026-10,West,Pro,180000,60
+2026-10,East,Starter,100000,50
+2026-11,West,Starter,140000,70
+2026-11,East,Pro,150000,50

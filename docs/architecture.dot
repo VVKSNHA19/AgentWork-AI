@@ -1,0 +1,19 @@
+digraph G {
+ graph [rankdir=LR, bgcolor="#f4f8f6", pad=".35", nodesep=".35", ranksep=".65", label="AgentWork AI | component architecture", labelloc=t, fontsize=21, fontname="DejaVu Sans"];
+ node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#9cbab2", penwidth=1.5, fontname="DejaVu Sans", fontsize=11, margin=".18,.12"];
+ edge [color="#51766e", fontname="DejaVu Sans", fontsize=10, arrowsize=.7];
+ UI [label="Browser workspace\nTasks · output · review", fillcolor="#d6f2e7"];
+ API [label="FastAPI\nValidation · endpoints"];
+ Workflow [label="LangGraph\nSupervisor + specialists", fillcolor="#c0e9d9"];
+ MCP [label="MCP stdio\nClient ↔ server"];
+ RAG [label="BM25 retrieval\nFictional policy files"];
+ SQL [label="SQLite / PostgreSQL\nSales + run history"];
+ LLM [label="Ollama (optional)\nEvidence-conditioned LLM", style="rounded,dashed,filled"];
+ UI -> API [label=" HTTP"];
+ API -> Workflow;
+ Workflow -> MCP;
+ MCP -> RAG;
+ MCP -> SQL;
+ API -> SQL [label=" persistence"];
+ Workflow -> LLM [style=dashed];
+}

@@ -1,0 +1,20 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="#f4f8f6", pad=".3", nodesep=".3", ranksep=".45", label="AgentWork AI | workflow and review", labelloc=t, fontsize=20, fontname="DejaVu Sans"];
+ node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#9cbab2", fontname="DejaVu Sans", fontsize=10, margin=".2,.12"];
+ edge [color="#51766e", fontname="DejaVu Sans", fontsize=9, arrowsize=.7];
+ start [label="Task request", fillcolor="#d6f2e7"];
+ route [label="Rule-based supervisor", fillcolor="#c0e9d9"];
+ know [label="Document specialist\nRetrieve and respond"];
+ data [label="Analytics specialist\nFixed SQL aggregation"];
+ draft [label="Draft specialist\nRetrieve and compose"];
+ valid [label="Validate response"];
+ persist [label="Persist run"];
+ done [label="Completed", fillcolor="#d6f2e7"];
+ review [label="Awaiting review", fillcolor="#fff0c9"];
+ approve [label="Approved (record only)"];
+ reject [label="Rejected"];
+ start -> route; route -> know; route -> data; route -> draft;
+ know -> valid; data -> valid; draft -> valid; valid -> persist;
+ persist -> done [label="knowledge / analytics"]; persist -> review [label="draft"];
+ review -> approve; review -> reject;
+}

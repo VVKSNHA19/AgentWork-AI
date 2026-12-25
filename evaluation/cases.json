@@ -1,0 +1,12 @@
+[
+ {"question":"What is the refund policy?","route":"knowledge","source":"refunds.txt","contains":"14 calendar days"},
+ {"question":"How many days to submit expense claims?","route":"knowledge","source":"expenses.txt","contains":"30 days"},
+ {"question":"What is the MFA access security rule?","route":"knowledge","source":"security.txt","contains":"multi-factor authentication"},
+ {"question":"What is the Priority 1 incident response target?","route":"knowledge","source":"support.txt","contains":"2-hour"},
+ {"question":"When does the manager assign a mentor?","route":"knowledge","source":"onboarding.txt","contains":"3 business days"},
+ {"question":"quasar zephyr xenolith","route":"knowledge","abstain":true},
+ {"question":"Show sales revenue by region","route":"analytics","total":780000},
+ {"question":"Show sales revenue by month","route":"analytics","total":780000},
+ {"question":"Draft an email explaining refund policy","route":"draft","source":"refunds.txt","status":"awaiting_approval"},
+ {"question":"Draft an email about expense reimbursement","route":"draft","source":"expenses.txt","status":"awaiting_approval"}
+]

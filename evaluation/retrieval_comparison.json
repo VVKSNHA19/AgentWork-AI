@@ -1,0 +1,619 @@
+[
+  {
+    "summary": {
+      "mode": "bm25",
+      "cases": 12,
+      "hit_at_1": 0.6,
+      "hit_at_3": 0.7,
+      "recall_at_3": 0.7,
+      "mrr": 0.65,
+      "negative_abstention_rate": 0.5,
+      "median_latency_ms": 2.41
+    },
+    "results": [
+      {
+        "question": "What is the refund policy?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 5.01
+      },
+      {
+        "question": "Can I get my money back?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0,
+        "abstained": true,
+        "latency_ms": 3.41
+      },
+      {
+        "question": "How can I recover my payment?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5,
+        "abstained": false,
+        "latency_ms": 3.59
+      },
+      {
+        "question": "How many days to submit expense claims?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 2.3
+      },
+      {
+        "question": "How do I get reimbursed for purchases?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0,
+        "abstained": true,
+        "latency_ms": 2.08
+      },
+      {
+        "question": "What is the MFA access security rule?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [
+          "security.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 2.1
+      },
+      {
+        "question": "How do I protect my account?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": 0.0,
+        "reciprocal_rank": 0,
+        "abstained": true,
+        "latency_ms": 2.04
+      },
+      {
+        "question": "What is the Priority 1 incident response target?",
+        "expected": [
+          "support.txt"
+        ],
+        "retrieved": [
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 2.08
+      },
+      {
+        "question": "When does the manager assign a mentor?",
+        "expected": [
+          "onboarding.txt"
+        ],
+        "retrieved": [
+          "onboarding.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 2.05
+      },
+      {
+        "question": "Explain refund and expense reimbursement rules.",
+        "expected": [
+          "refunds.txt",
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 3.17
+      },
+      {
+        "question": "What is the company's maternity leave policy?",
+        "expected": [],
+        "retrieved": [
+          "expenses.txt",
+          "security.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": false,
+        "latency_ms": 3.17
+      },
+      {
+        "question": "quasar zephyr xenolith",
+        "expected": [],
+        "retrieved": [],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": true,
+        "latency_ms": 2.52
+      }
+    ]
+  },
+  {
+    "summary": {
+      "mode": "semantic",
+      "cases": 12,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "negative_abstention_rate": 0,
+      "median_latency_ms": 1078.755
+    },
+    "results": [
+      {
+        "question": "What is the refund policy?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 3302.64
+      },
+      {
+        "question": "Can I get my money back?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1092.84
+      },
+      {
+        "question": "How can I recover my payment?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1131.05
+      },
+      {
+        "question": "How many days to submit expense claims?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "onboarding.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1114.76
+      },
+      {
+        "question": "How do I get reimbursed for purchases?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 947.71
+      },
+      {
+        "question": "What is the MFA access security rule?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "support.txt",
+          "onboarding.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 963.56
+      },
+      {
+        "question": "How do I protect my account?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "onboarding.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 967.88
+      },
+      {
+        "question": "What is the Priority 1 incident response target?",
+        "expected": [
+          "support.txt"
+        ],
+        "retrieved": [
+          "support.txt",
+          "security.txt",
+          "onboarding.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1177.73
+      },
+      {
+        "question": "When does the manager assign a mentor?",
+        "expected": [
+          "onboarding.txt"
+        ],
+        "retrieved": [
+          "onboarding.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1064.67
+      },
+      {
+        "question": "Explain refund and expense reimbursement rules.",
+        "expected": [
+          "refunds.txt",
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1064.64
+      },
+      {
+        "question": "What is the company's maternity leave policy?",
+        "expected": [],
+        "retrieved": [
+          "expenses.txt",
+          "onboarding.txt",
+          "support.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": false,
+        "latency_ms": 1212.32
+      },
+      {
+        "question": "quasar zephyr xenolith",
+        "expected": [],
+        "retrieved": [
+          "support.txt",
+          "refunds.txt",
+          "security.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": false,
+        "latency_ms": 1014.18
+      }
+    ]
+  },
+  {
+    "summary": {
+      "mode": "hybrid",
+      "cases": 12,
+      "hit_at_1": 0.9,
+      "hit_at_3": 1,
+      "recall_at_3": 1.0,
+      "mrr": 0.95,
+      "negative_abstention_rate": 0,
+      "median_latency_ms": 1077.6
+    },
+    "results": [
+      {
+        "question": "What is the refund policy?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 954.49
+      },
+      {
+        "question": "Can I get my money back?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "refunds.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 985.69
+      },
+      {
+        "question": "How can I recover my payment?",
+        "expected": [
+          "refunds.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt",
+          "support.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 0.5,
+        "abstained": false,
+        "latency_ms": 1172.21
+      },
+      {
+        "question": "How many days to submit expense claims?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "onboarding.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1274.96
+      },
+      {
+        "question": "How do I get reimbursed for purchases?",
+        "expected": [
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 960.34
+      },
+      {
+        "question": "What is the MFA access security rule?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "support.txt",
+          "onboarding.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1121.82
+      },
+      {
+        "question": "How do I protect my account?",
+        "expected": [
+          "security.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "onboarding.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1252.85
+      },
+      {
+        "question": "What is the Priority 1 incident response target?",
+        "expected": [
+          "support.txt"
+        ],
+        "retrieved": [
+          "support.txt",
+          "security.txt",
+          "onboarding.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1145.16
+      },
+      {
+        "question": "When does the manager assign a mentor?",
+        "expected": [
+          "onboarding.txt"
+        ],
+        "retrieved": [
+          "onboarding.txt",
+          "expenses.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 960.11
+      },
+      {
+        "question": "Explain refund and expense reimbursement rules.",
+        "expected": [
+          "refunds.txt",
+          "expenses.txt"
+        ],
+        "retrieved": [
+          "expenses.txt",
+          "refunds.txt",
+          "support.txt"
+        ],
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "abstained": false,
+        "latency_ms": 1033.38
+      },
+      {
+        "question": "What is the company's maternity leave policy?",
+        "expected": [],
+        "retrieved": [
+          "expenses.txt",
+          "security.txt",
+          "refunds.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": false,
+        "latency_ms": 983.91
+      },
+      {
+        "question": "quasar zephyr xenolith",
+        "expected": [],
+        "retrieved": [
+          "support.txt",
+          "refunds.txt",
+          "security.txt"
+        ],
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "recall_at_3": null,
+        "reciprocal_rank": 0,
+        "abstained": false,
+        "latency_ms": 1347.37
+      }
+    ]
+  }
+]
